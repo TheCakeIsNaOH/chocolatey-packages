@@ -7,7 +7,7 @@ Package can be verified like this:
 
 1. Go to
 
-   x32: https://github.com/JosefNemec/Playnite/releases/download/10.65/Playnite1065.exe
+   x32: https://github.com/JosefNemec/Playnite/releases/download/10.66/Playnite1066.exe
 
    to download the installer.
 
@@ -15,5 +15,5 @@ Package can be verified like this:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
 
-   checksum32: 99959AABF2FEAE11C71B8A4DBD4286F01071ED2A865B02F3C069974ACF8244F1
+   checksum32: 3AF3EB1E85496B0FFDA54B4286DF7318F02A6957C23E02C8B2CB0EBB5A9B3310
    checksumType: sha256
