@@ -1,10 +1,10 @@
 ﻿$ErrorActionPreference = 'Stop';
 $toolsDir              = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url64                 = 'https://dl.4kdownload.com/app/4ktokkit_26.0.0_x64.msi?source=chocolatey'
+$url64                 = 'https://dl.4kdownload.com/app/4ktokkit_26.0.1_x64.msi?source=chocolatey'
 $pp                    = Get-PackageParameters
 $shortcutName          = '4K Tokkit.lnk'
 $shortcut              = [System.IO.Path]::Combine(([System.Environment]::GetFolderPath("Desktop")), $shortcutName)
-$checksum64            = 'a7ec8974046bceefab40b6aafef98f2c47f14e2e84b1e9ad37412742c7e7411c'
+$checksum64            = 'f064ceb60fbb6835373b03926cf9197f20f05c3ae5a443fd32b36406b7fc8152'
 
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
