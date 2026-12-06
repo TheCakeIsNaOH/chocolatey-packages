@@ -7,8 +7,8 @@ Package can be verified like this:
 
 1. Go to
 
-   x32: https://github.com/yt-dlp/yt-dlp-nightly-builds/releases/download/2026.12.04.232701/yt-dlp_x86.exe
-   x64: https://github.com/yt-dlp/yt-dlp-nightly-builds/releases/download/2026.12.04.232701/yt-dlp.exe
+   x32: https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp_x86.exe
+   x64: https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp.exe
 
    to download the installers.
 
@@ -16,6 +16,6 @@ Package can be verified like this:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
 
-   checksum32: E94B291459F810DFD2DB944C888ADE2D70FD74C4DAC7D4906D6921964FCD9D7B
-   checksum64: 6EDBDB4B3AA4A98361D6023E911A391AE5C10E1A3188EDE9889F62B966BDB647
+   checksum32: EAE7E97FAD7E3041291D30601452CE855E5DE33AE8C3FF01E3D06BDD30232C57
+   checksum64: AC8ABEF21E2C2A6A341CFF7969B05497AAD40390B22BEB5AB1BD1CDCF8792DF5
    checksumType: sha256
