@@ -14,11 +14,13 @@ function global:au_BeforeUpdate {
 }
 
 function global:au_GetLatest {
-    $updatesApiUrl = "http://flirc.tv/software/release/gui/windows/appcast.xml"
+    $updatesApiUrl = "https://update.flirc.tv/skipapp/release/win/appcast.xml?token=skipAppUpdate"
     [xml]$updatesApiPage = Invoke-WebRequest -Uri $updatesApiUrl -UseBasicParsing
+    
+    $enclosure =  $updatesApiPage.rss.channel.item.enclosure | Where-Object os -eq "windows-x64"
 
-    $url32 = $updatesApiPage.rss.channel.item.enclosure.url
-    $version = $updatesApiPage.rss.channel.item.enclosure.version
+    $url32 = $enclosure.url
+    $version = $enclosure.version
 
     return @{ Version = $version; URL32 = $url32 }
 }
