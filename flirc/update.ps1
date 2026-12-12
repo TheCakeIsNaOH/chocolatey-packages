@@ -14,7 +14,7 @@ function global:au_BeforeUpdate {
 }
 
 function global:au_GetLatest {
-    $updatesApiUrl = "http://flirc.com/software/release/gui/windows/appcast.xml"
+    $updatesApiUrl = "http://flirc.tv/software/release/gui/windows/appcast.xml"
     [xml]$updatesApiPage = Invoke-WebRequest -Uri $updatesApiUrl -UseBasicParsing
 
     $url32 = $updatesApiPage.rss.channel.item.enclosure.url

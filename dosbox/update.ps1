@@ -17,8 +17,8 @@ function global:au_BeforeUpdate {
 
 function global:au_GetLatest {
     $download_page = Invoke-WebRequest -Uri https://sourceforge.net/projects/dosbox/files/dosbox/ -UseBasicParsing
-	$folder        = "https://sourceforge.net" + ($download_page.Links | ? href -match "\d\.\d\d" | select -expand href -first 1)
-	$version       = $folder -split '/' | select -Last 1 -skip 1
+	$folder        = ($download_page.Links | ? href -match "\d\.\d\d" | select -expand href -first 1)
+	$version       = $folder -split '/' | select -Last 1 -skip 2
 	$url32         = $folder + 'DOSBox' + $version + '-win32-installer.exe/download'
 	$mod_version   = $version.replace('-','.')
 	

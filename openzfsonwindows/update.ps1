@@ -23,7 +23,7 @@ function global:au_GetLatest {
     $match64 = ".*\.exe"
     $url64   = 'https://github.com' + ($download_page.links | ? href -match $match64 | Select-Object -First 1 -ExpandProperty href)
     
-	$version    = ($url64 -split '/' | select -Last 1 -Skip 1).trim("zfswin-") -replace "rc", "-rc"
+	$version    = Get-Version ($url64 -split '/' | select -Last 1 -Skip 1)
     
 	return @{ Version = $version; URL64 = $url64 }
 }
