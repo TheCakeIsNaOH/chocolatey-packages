@@ -36,7 +36,10 @@ function global:au_GetLatest {
 	$version    = ($url32 -split '/' | select -Last 1 -Skip 1).trim("v")
     
     # Skip if not trimmed version not included in release
-    if ([string]::IsNullOrWhiteSpace($version)) { $version = "0.0.0" }
+    if ([string]::IsNullOrWhiteSpace($version)) { 
+        $version = "0.0.0" 
+        return @{ Version = $version }
+    }
     
 	return @{ Version = $version; URL32 = $url32; URL64 = $url64 }
 }
