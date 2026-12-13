@@ -7,7 +7,7 @@ Package can be verified like this:
 
 1. Go to
 
-   x64: https://dl.dolphin-emu.org/builds/23/50/dolphin-master-2609-370-x64.7z
+   x64: https://dl.dolphin-emu.org/builds/73/f5/dolphin-master-2609-374-x64.7z
 
    to download the zip.
 
@@ -15,4 +15,4 @@ Package can be verified like this:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
 
-   checksum64: 999A054C2B57F49BCAE349020BCC745E057D8CC4BAE75140CDC05ECD40C9B76C
+   checksum64: ABA454EF3461EBCD538B542730DDE8D7E623DE3AC699141C962E195407D00D79

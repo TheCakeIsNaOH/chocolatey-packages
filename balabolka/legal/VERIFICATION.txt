@@ -10,7 +10,7 @@ Download URL from authors site at: https://www.cross-plus-a.com/balabolka.htm
 
 3. Get sha256 checksum of included setup with utility of choice, also included below for convenience
 
-   Checksum32: 95B84A3398B7A0CF8EAC0D3917657754E848D8BF5127510AC67F5ED5D0F00A9E
+   Checksum32: 991786E2D078486300409D855BC9D43F2EF2DB08F578C904B7262E65536E12CD
 
 
 4. Check that it matches checksum of included setup.exe
