@@ -28,8 +28,8 @@ if ($pp['NoShell']) {
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   fileType      = 'MSI'
-  url64         = 'https://github.com/nextcloud-releases/desktop/releases/download/v35.0.5/Nextcloud-35.0.5-x64.msi'
-  checksum64    = 'e9e5d62e902ac5f713d919c4f7d2615de6e38b9c763603427e11e5a524242879'
+  url64         = 'https://github.com/nextcloud-releases/desktop/releases/download/v35.0.6/Nextcloud-35.0.6-x64.msi'
+  checksum64    = '5337d13d038b0c2002cd6a5e91e89248d0c4fa516dd2e1b1a25ea9e971b033a8'
   checksumType64= 'sha256'
   silentArgs    = $silentArgs
   validExitCodes= @(0, 3010, 1641)

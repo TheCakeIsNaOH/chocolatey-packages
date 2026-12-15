@@ -1,7 +1,7 @@
 ﻿$toolsPath = Split-Path $MyInvocation.MyCommand.Definition
 . $toolsPath\helpers.ps1
 
-$version = '161.0.8218.0-canary'
+$version = '161.0.8219.0-canary'
 if ($version -le (Get-ChromeCanaryVersion)) {
   Write-Host "Google Chrome Canary $version is already installed."
   return
@@ -11,7 +11,7 @@ $packageArgs = @{
   packageName            = 'googlechrome'
   fileType               = 'EXE'
   url                    = 'https://dl.google.com/tag/s/appguid=%7B4EA16AC7-FD5A-47C3-875B-DBF4A2008C20%7D&usagestats=1&ap=-statsdef_1/update2/installers/ChromeSetup.exe'
-  checksum               = '45f725408b1337bb8d4269b3eda92cbe15844b2a7b008c586b805f7df7aeea44'
+  checksum               = 'dd443932a282477ce0a8e62ab6f0dc081a7cdbe3f2a9f4011aa01f744a114970'
   checksumType           = 'sha256'
   silentArgs             = "/silent /install"
   validExitCodes         = @(0)

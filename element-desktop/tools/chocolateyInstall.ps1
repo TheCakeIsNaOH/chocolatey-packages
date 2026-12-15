@@ -2,8 +2,8 @@
 $toolsDir              = Split-Path $MyInvocation.MyCommand.Definition
 
 $packageArgs = @{
-  url64			 = 'https://packages.element.io/desktop/install/win32/x64/Element%20Setup%201.12.36.exe'
-  checksum64     = '1ec8cfa2c027b1ab64f0d8408fae995e9028bd123d0cc8806c9817dbc0084918'
+  url64			 = 'https://packages.element.io/desktop/install/win32/x64/Element%20Setup%201.12.37.exe'
+  checksum64     = '024d87241df07fe2d766154b0a618a96f8269d4d8737ad6335ac291b4ae2190e'
   checksumType64 = 'sha256'
   packageName    = $env:ChocolateyPackageName
   installerType  = 'exe'
