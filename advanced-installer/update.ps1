@@ -14,7 +14,7 @@ function global:au_BeforeUpdate {
 }
 
 function global:au_GetLatest {
-	$download_page = Invoke-WebRequest -Uri https://www.advancedinstaller.com/version-history.html -UseBasicParsing
+	$download_page = Invoke-WebRequest -Uri https://www.advancedinstaller.com/version-history.html -UseBasicParsing -UserAgent "AdvancedInstaller"
 	$regex         = 'release-\d'
     $versionNotes  = $download_page.links | ? href -match $regex | select -First 1 -expand href
 	
