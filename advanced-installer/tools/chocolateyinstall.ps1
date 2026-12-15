@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop';
 $toolsDir              = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url                   = 'https://www.advancedinstaller.com/downloads/24.1/advinst.msi'
-$checksum              = '139a97ae4b7c72566c3746bb5763a36f0c198670b80601b3b939412940c06cf5'
+$url                   = 'https://www.advancedinstaller.com/downloads/24.2.1/advinst.msi'
+$checksum              = '339962a606722b9458961023288fc899363a5acd2bc1699e8c49e8e619d757b1'
 
 $packageArgs = @{
 	packageName    = 'advanced-installer'
