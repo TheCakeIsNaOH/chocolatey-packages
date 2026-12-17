@@ -8,8 +8,8 @@ $packageArgs = @{
   silentArgs     = '-s'
   validExitCodes = @(0)
   softwareName   = 'GitHub Desktop'
-  url64          = 'https://desktop.githubusercontent.com/releases/4.0.0-0f104a18/GitHubDesktopSetup-x64.exe'
-  checksum64     = '83b52decb7be64eac69e8ed641b320c1f26ad5b4958923411c8744e1f3b7886a'
+  url64          = 'https://desktop.githubusercontent.com/releases/4.0.1-53be01da/GitHubDesktopSetup-x64.exe'
+  checksum64     = '49f7ea69467dfcdd8e7deb5ef18ad59eada567e70e33f2b63cdca88dc2f36f9f'
   checksumType64 = 'sha256'
 }
 

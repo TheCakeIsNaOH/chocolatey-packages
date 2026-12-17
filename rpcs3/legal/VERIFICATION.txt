@@ -7,7 +7,7 @@ Package can be verified like this:
 
 1. Go to
 
-   x64: https://github.com/RPCS3/rpcs3-binaries-win/releases/download/build-5a56107830e2331ec1907661adea9be0ec016ac5/rpcs3-v0.0.44-20772-5a561078_win64_msvc.7z
+   x64: https://github.com/RPCS3/rpcs3-binaries-win/releases/download/build-a3ec620b30e7f5302efd9fff9b222a3c16ac83ff/rpcs3-v0.0.44-20773-a3ec620b_win64_msvc.7z
 
    to download the zip.
 
@@ -15,4 +15,4 @@ Package can be verified like this:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
 
-   checksum64: ECFAB946D7F37DD28D35374658B454F13685D1D96AF950C6A821ED699E5309DB
+   checksum64: F11B4F3C462FA6E69A5B7A3E4776E221AE669A78CC32FC40516ED796BFF07642
