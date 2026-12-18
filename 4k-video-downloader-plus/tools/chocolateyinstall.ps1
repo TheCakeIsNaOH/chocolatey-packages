@@ -1,10 +1,10 @@
 ﻿$ErrorActionPreference = 'Stop';
 $toolsDir              = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url64                 = 'https://dl.4kdownload.com/app/4kvideodownloaderplus_26.4.1_x64.msi?source=chocolatey'
+$url64                 = 'https://dl.4kdownload.com/app/4kvideodownloaderplus_26.4.2_x64.msi?source=chocolatey'
 $pp                    = Get-PackageParameters
 $shortcutName          = '4K Video Downloader Plus.lnk'
 $shortcut              = [System.IO.Path]::Combine(([System.Environment]::GetFolderPath("Desktop")), $shortcutName)
-$checksum64            =  '2cf745d9e022e595e00a8a51c94f207b754fd87a3fba2da0912f9fc9f2540f57'
+$checksum64            =  '5a71635d93e3ae48b2b1678615aaf8220f66b903954b41ad8edfe8c9a1ec185f'
 
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName

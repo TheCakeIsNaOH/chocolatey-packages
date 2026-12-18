@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop';
 $toolsDir              = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url64                 = 'https://dl.4kdownload.com/app/4kyoutubetomp3_26.4.1_x64.msi?source=chocolatey'
-$checksum64            = '16650b8b59d8185034722821da89005af7a9ab3e67ce5eefe88149264889f86b'
+$url64                 = 'https://dl.4kdownload.com/app/4kyoutubetomp3_26.4.2_x64.msi?source=chocolatey'
+$checksum64            = '167cfe0a95a045caeaf6cd142e98d4120da681f011f5543dd782f6aaff9e4e7b'
 $pp                    = Get-PackageParameters
 $shortcutName          = '4K YouTube to MP3.lnk'
 $shortcut              = [System.IO.Path]::Combine(([System.Environment]::GetFolderPath("Desktop")), $shortcutName)
