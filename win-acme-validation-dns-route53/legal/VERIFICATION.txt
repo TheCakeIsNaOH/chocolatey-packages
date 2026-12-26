@@ -7,7 +7,7 @@ Package can be verified like this:
 
 1. Go to
 
-   x32: https://github.com/win-acme/win-acme/releases/download/v2.4.1/plugin.validation.dns.route53.v2.4.1.2444.zip
+   x32: https://github.com/win-acme/win-acme/releases/download/v2.4.2/plugin.validation.dns.route53.v2.4.2.2566.zip
    
    to download the zip.
 
@@ -15,4 +15,4 @@ Package can be verified like this:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
 
-   checksum32: 4483C8307DB016111A7945DF4EF07160955D13CB64FAC983113F31E924DC38DC
+   checksum32: E5C11605D213181B47D4A794D16872C628F561110A9CF3788C0F9B45363F0554

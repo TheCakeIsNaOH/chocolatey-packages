@@ -7,7 +7,7 @@ Package can be verified like this:
 
 1. Go to
 
-   x32: https://github.com/win-acme/win-acme/releases/download/v2.4.1/plugin.validation.dns.aliyun.v2.4.1.2444.zip
+   x32: https://github.com/win-acme/win-acme/releases/download/v2.4.2/plugin.validation.dns.aliyun.v2.4.2.2566.zip
    
    to download the zip.
 
@@ -15,4 +15,4 @@ Package can be verified like this:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
 
-   checksum32: A9570776691B5021D49CF104B06005336FBDB81B58B51AAB2DA888057B7A502B
+   checksum32: C6454B8A6AE2938331A17090CA463C2D5B6D2026B2FEAB2E215EF8EE57C65FBD

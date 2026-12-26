@@ -7,7 +7,7 @@ Package can be verified like this:
 
 1. Go to
 
-   x32: https://github.com/win-acme/win-acme/releases/download/v2.4.1/plugin.validation.dns.ns1.v2.4.1.2444.zip
+   x32: https://github.com/win-acme/win-acme/releases/download/v2.4.2/plugin.validation.dns.ns1.v2.4.2.2566.zip
    
    to download the zip.
 
@@ -15,4 +15,4 @@ Package can be verified like this:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
 
-   checksum32: 4288BA17B60D930D2C07088298512807910657AF3FCA9CD6935AE163EF82AF6D
+   checksum32: 1CFACBD3FE1B2A9A78C9FF8A92200D4405BDE56002AAC8E219E908F7D044B1FA

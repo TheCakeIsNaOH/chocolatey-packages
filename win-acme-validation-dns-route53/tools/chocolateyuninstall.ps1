@@ -2,7 +2,7 @@
 $toolsDir              = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
 $packageArgs = @{
-    FilePath   = 'plugin.validation.dns.route53.v2.4.1.2444.zip'
+    FilePath   = 'plugin.validation.dns.route53.v2.4.2.2566.zip'
 }
 
 Uninstall-ChocolateyZipPackage -PackageName $env:ChocolateyPackageName -ZipFileName $packageArgs.FilePath

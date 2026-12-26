@@ -7,7 +7,7 @@ Package can be verified like this:
 
 1. Go to
 
-   x32: https://github.com/win-acme/win-acme/releases/download/v2.4.1/plugin.store.userstore.v2.4.1.2444.zip
+   x32: https://github.com/win-acme/win-acme/releases/download/v2.4.2/plugin.store.userstore.v2.4.2.2566.zip
    
    to download the zip.
 
@@ -15,4 +15,4 @@ Package can be verified like this:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
 
-   checksum32: 542A17C6A98E0F3B998B10BB2098E5C2B166C32641BAFC5D36C9FC113CA971AD
+   checksum32: 5280EDA32CA3FAC8A7DFA7D00227071F9692EAFCC6A3767FD0AF182FDDEDF1C2

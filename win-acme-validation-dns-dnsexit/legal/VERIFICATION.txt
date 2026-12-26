@@ -7,7 +7,7 @@ Package can be verified like this:
 
 1. Go to
 
-   x32: https://github.com/win-acme/win-acme/releases/download/v2.4.1/plugin.validation.dns.dnsexit.v2.4.1.2444.zip
+   x32: https://github.com/win-acme/win-acme/releases/download/v2.4.2/plugin.validation.dns.dnsexit.v2.4.2.2566.zip
    
    to download the zip.
 
@@ -15,4 +15,4 @@ Package can be verified like this:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
 
-   checksum32: 8ABD87BF37697E1EC92954C617F6DD65C80EFE7F71FEF46B23B6A1C59625FEDE
+   checksum32: 1260D0B119807DF5A16F2230E5B69B8C270E3F709055726D474B0583430784F4

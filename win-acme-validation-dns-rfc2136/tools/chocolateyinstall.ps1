@@ -5,7 +5,7 @@ $destination           = Join-Path $(Get-ToolsLocation) 'win-acme'
 $packageArgs = @{
     packageName    = "$env:chocolateyPackageName"
     destination    = $destination
-    FileFullPath   = Join-Path $toolsDir 'plugin.validation.dns.rfc2136.v2.4.1.2444.zip'
+    FileFullPath   = Join-Path $toolsDir 'plugin.validation.dns.rfc2136.v2.4.2.2566.zip'
 }
 
 Get-ChocolateyUnzip @packageArgs

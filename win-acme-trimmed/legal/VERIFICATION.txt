@@ -7,8 +7,8 @@ Package can be verified like this:
 
 1. Go to
 
-   x32: https://github.com/win-acme/win-acme/releases/download/v2.2.9.1701/win-acme.v2.2.9.1701.x86.trimmed.zip
-   x64: https://github.com/win-acme/win-acme/releases/download/v2.2.9.1701/win-acme.v2.2.9.1701.x64.trimmed.zip
+   x32: https://github.com/win-acme/win-acme/releases/download/v2.4.2/win-acme.v2.4.2.2566.x86.trimmed.zip
+   x64: https://github.com/win-acme/win-acme/releases/download/v2.4.2/win-acme.v2.4.2.2566.x64.trimmed.zip
    
    to download the zip.
 
@@ -16,5 +16,5 @@ Package can be verified like this:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
 
-   checksum32: 7A6F03640531006574DAFC03AEA7F40D4A244A63C7C638CCD5482029CFADF5D6
-   checksum64: F4DC3B144841FFDBA391CE168C273D7A686D45A359075E30EE4BF4EE186857D6
+   checksum32: B58F2B72BA7FB31A1336A2FD605A5BC6A8C490E34F9FA1087414E53D6D4B4A53
+   checksum64: 40BDBA93A99E1A0151077163932C30125AC5F7C134958EA8422DB9FE72E7709C

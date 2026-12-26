@@ -7,7 +7,7 @@ Package can be verified like this:
 
 1. Go to
 
-   x32: https://github.com/win-acme/win-acme/releases/download/v2.4.1/plugin.validation.dns.linode.v2.4.1.2444.zip
+   x32: https://github.com/win-acme/win-acme/releases/download/v2.4.2/plugin.validation.dns.linode.v2.4.2.2566.zip
    
    to download the zip.
 
@@ -15,4 +15,4 @@ Package can be verified like this:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
 
-   checksum32: 302EE8589D84CB6269C9496E59A67F26E592DD9CCCAFF710D03CC195133497B3
+   checksum32: CEBD2C7A1D02FB6CD8523BBF033B8536BDFBBA7A56891D8723FDA1322B717787

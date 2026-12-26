@@ -7,7 +7,7 @@ Package can be verified like this:
 
 1. Go to
 
-   x64: https://github.com/d2lang/d2/releases/download/v0.12.0/d2-v0.12.0-windows-amd64.msi
+   x64: https://github.com/d2lang/d2/releases/download/v0.12.1/d2-v0.12.1-windows-amd64.msi
    
    to download the zip.
 
@@ -15,4 +15,4 @@ Package can be verified like this:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
 
-   checksum64: 94571E72DA653CA7080B8114206D5B75699C764681FC3DC6BA35F41AF878B91A
+   checksum64: E40E2520B8FC00C333D86D02C146BD74ECB5680D18533143D7F435696F7FC9E1

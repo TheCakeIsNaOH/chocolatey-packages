@@ -7,7 +7,7 @@ Package can be verified like this:
 
 1. Go to
 
-   x32: https://github.com/win-acme/win-acme/releases/download/v2.4.1/plugin.validation.http.rest.v2.4.1.2444.zip
+   x32: https://github.com/win-acme/win-acme/releases/download/v2.4.2/plugin.validation.http.rest.v2.4.2.2566.zip
    
    to download the zip.
 
@@ -15,4 +15,4 @@ Package can be verified like this:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
 
-   checksum32: 9780B591FA93E61FBDC8F2E27BFA164EE51CB3F21E9DB3923E3D007EA0010675
+   checksum32: 2CF88BBE70AD976CB423DE64591814375B1FB9A9DF427F936C918C7A543F3845

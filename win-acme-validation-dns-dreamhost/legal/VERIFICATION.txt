@@ -7,7 +7,7 @@ Package can be verified like this:
 
 1. Go to
 
-   x32: https://github.com/win-acme/win-acme/releases/download/v2.4.1/plugin.validation.dns.dreamhost.v2.4.1.2444.zip
+   x32: https://github.com/win-acme/win-acme/releases/download/v2.4.2/plugin.validation.dns.dreamhost.v2.4.2.2566.zip
    
    to download the zip.
 
@@ -15,4 +15,4 @@ Package can be verified like this:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
 
-   checksum32: F173C3A4F538D67BB1AD2594E880BC4799B1DFE79EE0CECF047AA67A1C6A0E3E
+   checksum32: E04699769586637FA7CE005D4F692425C5D39EB3E3E5A5D3473D3B29D93C1830

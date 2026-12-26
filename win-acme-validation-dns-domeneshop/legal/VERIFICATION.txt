@@ -7,7 +7,7 @@ Package can be verified like this:
 
 1. Go to
 
-   x32: https://github.com/win-acme/win-acme/releases/download/v2.4.1/plugin.validation.dns.domeneshop.v2.4.1.2444.zip
+   x32: https://github.com/win-acme/win-acme/releases/download/v2.4.2/plugin.validation.dns.domeneshop.v2.4.2.2566.zip
    
    to download the zip.
 
@@ -15,4 +15,4 @@ Package can be verified like this:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
 
-   checksum32: 51D715C4C29B3ED21D12B745FE9F293983CF89EB145C6215F1F1DD5938145641
+   checksum32: 0B98DF78302553A19B4565AB5343CB76DDAC2BDB9FE6FE7011CA17130FFDA8E6
