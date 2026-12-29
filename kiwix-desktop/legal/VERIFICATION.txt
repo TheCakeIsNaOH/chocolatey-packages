@@ -15,4 +15,4 @@ Package can be verified like this:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
 
-   checksum64: 6B10D484B3A2BC8D03AAF3A4C384EFDC9BFA3346C26132CEB60475741F923022
+   checksum64: 74357E0B326EE9395963000183A2DA0DB0E1D7D9FC0ABCFF92072F36468D9EEA
