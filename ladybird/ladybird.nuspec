@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Do not remove this test for UTF-8: if “Ω” doesn’t appear as greek uppercase omega letter enclosed in quotation marks, you should use an editor that supports UTF-8, not this one. -->
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>ladybird</id>
+    <version>0.0.1</version>
+    <packageSourceUrl>https://github.com/TheCakeIsNaOH/chocolatey-packages/tree/master/ladybird</packageSourceUrl>
+    <owners>TheCakeIsNaOH</owners>
+    <title>Ladybird Browser</title>
+    <authors>Ladybird Browser Initiative and contributors</authors>
+    <projectUrl>https://ladybird.org/</projectUrl>
+    <iconUrl>https://cdn.statically.io/gh/TheCakeIsNaOH/chocolatey-packages@98c42f3e46844da3b295ffab3e0de0dc1474236c/Icons/ladybird.png</iconUrl>
+    <copyright>2024-2026 Ladybird Browser Initiative</copyright>
+    <licenseUrl>https://github.com/LadybirdBrowser/ladybird/blob/master/LICENSE</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <projectSourceUrl>https://github.com/LadybirdBrowser/ladybird</projectSourceUrl>
+    <docsUrl>https://ladybird.org/#faq</docsUrl>
+    <bugTrackerUrl>https://github.com/LadybirdBrowser/ladybird/issues</bugTrackerUrl>
+    <tags>ladybird browser web-browser webengine independent alpha</tags>
+    <summary>A truly independent web browser, backed by a non-profit.</summary>
+    <description>
+Ladybird is a brand-new browser and web engine, developed from scratch by the non-profit Ladybird Browser Initiative. It is not a fork of Chromium, Gecko or WebKit, has no monetization, and is free and open source software. Ladybird supports Windows, macOS and Linux.
+
+### Notes
+- Ladybird is currently in **alpha**. Expect bugs and missing features; you can report issues from within the browser or on GitHub.
+- This package tracks the alpha releases and embeds the official Windows x64 installer. Because the package version carries the `-alpha` prerelease tag, install and upgrade with `choco install ladybird --prerelease` / `choco upgrade ladybird --prerelease`.
+
+**Please Note**: This is an automatically updated package. If you find it is out of date by more than a day or two, please contact the maintainer(s) and let them know the package is no longer updating correctly.</description>
+    <releaseNotes>https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.53.1</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+    <file src="legal\**" target="legal" />
+  </files>
+</package>
