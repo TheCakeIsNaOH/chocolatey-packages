@@ -3,7 +3,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>ladybird</id>
-    <version>0.0.1</version>
+    <version>2026.53.1-alpha</version>
     <packageSourceUrl>https://github.com/TheCakeIsNaOH/chocolatey-packages/tree/master/ladybird</packageSourceUrl>
     <owners>TheCakeIsNaOH</owners>
     <title>Ladybird Browser</title>

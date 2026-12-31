@@ -15,7 +15,7 @@ Package can be verified like this:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
 
-   checksum64: de39439fdc30ba9c161ae1ccd80cdf9333c6cf620ed16be4803bbbbdd02e6556
+   checksum64: DE39439FDC30BA9C161AE1CCD80CDF9333C6CF620ED16BE4803BBBBDD02E6556
    checksumType: sha256
 
 The installer is built from the project source code, whose license (BSD 2-Clause) is included in this package as legal/LICENSE.txt and is also available in the project source code here:
