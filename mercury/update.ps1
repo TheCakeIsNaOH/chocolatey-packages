@@ -2,7 +2,7 @@
 . $([System.IO.Path]::Combine("..", '_scripts', 'Get-GitHubLatestReleaseLinks.ps1'))
 
 function global:au_GetLatest {
-    $download_page = Get-GitHubLatestReleaseLinks -User "Alex313031" -Repository "Mercury"
+    $download_page = Get-GitHubLatestReleaseLinks -User "gz83" -Repository "Mercury"
 	
     $url64 = $download_page.links | ? { $_.href -match 'AVX2_installer.exe$' } | select -expand href -First 1
     $version = ($url64 -split '/' | select -Last 1 -Skip 1).trim("v.")
