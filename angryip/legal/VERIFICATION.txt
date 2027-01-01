@@ -7,7 +7,7 @@ Package can be verified like this:
 
 1. Go to
 
-   x32: https://github.com/angryip/ipscan/releases/download/3.12.2/ipscan-3.12.2-setup.exe
+   x32: https://github.com/angryip/ipscan/releases/download/3.12.3/ipscan-3.12.3-setup.exe
 
    to download the installer.
 
@@ -15,5 +15,5 @@ Package can be verified like this:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
 
-   checksum32: ED6DAF48D8648F722900B9EEE5D60A73F28715F7B4558050A09E0690AA324C04
+   checksum32: C381FCA09287A89D428364553C1875847A8F020069A1FFCCF84B19D9615F6781
    checksumType: sha256
