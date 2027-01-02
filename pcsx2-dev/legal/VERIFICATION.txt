@@ -7,7 +7,7 @@ Package can be verified like this:
 
 1. Go to
 
-   x64: https://github.com/PCSX2/pcsx2/releases/download/v2.9.286/pcsx2-v2.9.286-windows-x64-Qt.7z
+   x64: https://github.com/PCSX2/pcsx2/releases/download/v2.9.289/pcsx2-v2.9.289-windows-x64-Qt.7z
 
    to download the zip.
 
@@ -15,7 +15,7 @@ Package can be verified like this:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
 
-   checksum64: 5D20DC439060A4A820AE9E3C27A21452EFF1DFEB8AF82DF409F5DA86A15309DB
+   checksum64: F41D58EA204018B605266DB5874E22FFA2DF7516486A0A52E218A90A070045F3
 
 ----------------------------------------------------------------------
 
